@@ -1,0 +1,22 @@
+{
+  "type": "steps",
+  "prompt": "The question \"What's a good name for a friendly orange cat?\" being answered one prediction at a time. Drag through and watch each step only ever see what came before it:",
+  "steps": [
+    {
+      "label": "Step 1: start of the reply",
+      "content": "The model has only your question to go on. It predicts the single most likely first word of a good reply: \"How\" (as in \"How about...\")."
+    },
+    {
+      "label": "Step 2: one word in",
+      "content": "Now it sees your question plus \"How\", and predicts the next piece: \"about\". Every step only ever looks at the text so far - there's no plan for the whole sentence sitting in memory somewhere."
+    },
+    {
+      "label": "Step 3: building the name",
+      "content": "Text so far: \"How about\". Orange cats are heavily associated with certain names in its training data, so it predicts \"Marmalade\" next - a strong, well-worn pattern for this exact context (friendly + orange + cat)."
+    },
+    {
+      "label": "Step 4: finishing the thought",
+      "content": "Text so far: \"How about Marmalade\". It predicts \"?\" to close the suggestion, and could keep going from here - each new word is still just one more prediction conditioned on everything generated so far, including its own earlier guesses."
+    }
+  ]
+}

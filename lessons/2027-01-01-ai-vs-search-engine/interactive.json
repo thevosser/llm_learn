@@ -1,0 +1,22 @@
+{
+  "type": "steps",
+  "prompt": "Four real questions - drag through and notice which tool is actually built to answer each one well:",
+  "steps": [
+    {
+      "label": "\"What's the weather in Chicago right now?\"",
+      "content": "Search engine territory - this needs a live, current data feed. A plain chatbot without live search would have to guess or refuse, since weather changes by the hour and its training data has a fixed cutoff."
+    },
+    {
+      "label": "\"Explain the difference between a Roth and traditional IRA\"",
+      "content": "Chatbot territory - this is stable, well-established knowledge that needs explaining and organizing, not a live lookup. A chatbot can tailor the explanation to your level in a way a ranked list of links can't."
+    },
+    {
+      "label": "\"What did [specific company] announce yesterday?\"",
+      "content": "Search engine territory (or a chatbot with live web search explicitly turned on) - this is recent, specific, and needs a real, checkable source, not a composed-from-patterns best guess."
+    },
+    {
+      "label": "\"Help me draft a polite email asking my landlord to fix a leak\"",
+      "content": "Chatbot territory - there's no \"source\" to look up here at all; this is pure drafting and synthesis from a description, exactly what the prediction mechanism is good at."
+    }
+  ]
+}

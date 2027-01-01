@@ -1,0 +1,14 @@
+{
+  "type": "toggle",
+  "prompt": "You ask an AI chatbot to name the author and year of a specific (somewhat obscure) study. Same confident tone either way - what's different underneath?",
+  "options": [
+    {
+      "label": "A well-documented fact",
+      "content": "This exact study and its details appeared, in roughly this form, across many places in its training data - news coverage, citations in other papers, summaries. The pattern is strongly reinforced, so the prediction is reliable. Confidence in tone and accuracy line up here."
+    },
+    {
+      "label": "An obscure or nonexistent one",
+      "content": "Little or nothing in training data matches this specific request closely, so the model predicts the most *plausible-shaped* answer instead - a real-sounding author name, a reasonable year, formatted exactly like a real citation. The tone doesn't change at all. Only the accuracy does - and there's no signal in the reply itself telling you which case you're in."
+    }
+  ]
+}

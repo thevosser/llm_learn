@@ -1,0 +1,14 @@
+{
+  "type": "toggle",
+  "prompt": "You type \"What's the capital of the country with the largest rainforest?\" into two different boxes. What's actually happening behind each one?",
+  "options": [
+    {
+      "label": "A search engine",
+      "content": "It looks for pages on the live web matching your words, ranks them by relevance and trust signals, and shows you links - it isn't answering the question itself, it's finding sources that might. The information is only as fresh as the pages it just crawled."
+    },
+    {
+      "label": "An AI chatbot (LLM)",
+      "content": "It isn't looking anything up right now. It's predicting, one token at a time, what a good answer looks like - based on patterns learned from the huge amount of text it was trained on, which has a cutoff date. It can compose an answer no single web page stated outright (\"largest rainforest\" + \"capital of that country\" combined) - but it can also sound just as confident when that prediction happens to be wrong."
+    }
+  ]
+}

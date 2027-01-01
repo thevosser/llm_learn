@@ -51,5 +51,13 @@
   { "folder": "2026-09-25-index-free-adjacency" },
   { "folder": "2026-09-25-columnar-databases" },
   { "folder": "2026-09-25-polyglot-persistence" },
-  { "folder": "2026-09-25-relational-algebra-vs-graph-query-languages" }
+  { "folder": "2026-09-25-relational-algebra-vs-graph-query-languages" },
+  { "folder": "2027-01-01-what-is-ai-today" },
+  { "folder": "2027-01-01-how-ai-chatbots-actually-work" },
+  { "folder": "2027-01-01-ai-confidently-wrong" },
+  { "folder": "2027-01-01-getting-good-results-from-ai" },
+  { "folder": "2027-01-01-ai-vs-search-engine" },
+  { "folder": "2027-01-01-picking-the-right-ai-tool" },
+  { "folder": "2027-01-01-privacy-basics-for-ai-tools" },
+  { "folder": "2027-01-01-free-vs-paid-ai-tools" }
 ]
