@@ -1,0 +1,14 @@
+{
+  "type": "toggle",
+  "prompt": "You want help planning meals for the week. Two ways to ask - same goal, very different requests:",
+  "options": [
+    {
+      "label": "\"Give me some dinner ideas\"",
+      "content": "No constraints given, so the model has to guess at all of them: how many meals, for how many people, any dietary limits, how much time you have to cook, what you already have. You'll likely get a generic list that's only coincidentally useful, and you'll spend your own time filtering it down to what actually fits."
+    },
+    {
+      "label": "\"5 dinners for 2 adults, 30 minutes or less, vegetarian, using mostly pantry staples\"",
+      "content": "Every constraint that actually matters is stated up front, so the model's prediction is shaped by exactly the right context instead of guessing at it. The result needs far less filtering - and if one suggestion misses, you can say \"swap #3 for something with rice\" instead of starting the whole request over."
+    }
+  ]
+}

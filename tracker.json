@@ -463,7 +463,9 @@
       "title": "nomic-embed-text: a local embedding model with task-specific prefixes",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["embeddings-vs-chat"],
+      "requires": [
+        "embeddings-vs-chat"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list. 'Embeddings' and 'RAG' from that list were skipped as topics here since embeddings-vs-chat and retrieval-augmented-generation already cover them - this batch builds on those instead of duplicating."
     },
     {
@@ -471,7 +473,9 @@
       "title": "Cosine similarity: comparing vectors by angle, not magnitude",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["embeddings-vs-chat"],
+      "requires": [
+        "embeddings-vs-chat"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -479,7 +483,10 @@
       "title": "Vector search: finding the nearest stored vectors to a query",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["embeddings-vs-chat", "cosine-similarity"],
+      "requires": [
+        "embeddings-vs-chat",
+        "cosine-similarity"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -487,7 +494,9 @@
       "title": "sqlite-vec: a loadable SQLite extension for vector search",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["vector-search"],
+      "requires": [
+        "vector-search"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -495,7 +504,9 @@
       "title": "Document chunking: splitting text into focused pieces before embedding",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["retrieval-augmented-generation"],
+      "requires": [
+        "retrieval-augmented-generation"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -503,7 +514,10 @@
       "title": "Metadata-filtered retrieval: combining SQL filters with vector similarity",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["retrieval-augmented-generation", "sqlite-vec"],
+      "requires": [
+        "retrieval-augmented-generation",
+        "sqlite-vec"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -511,7 +525,9 @@
       "title": "Citation in RAG answers: naming which retrieved source supported the answer",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["retrieval-augmented-generation"],
+      "requires": [
+        "retrieval-augmented-generation"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -519,7 +535,9 @@
       "title": "Retrieval-augmented few-shot prompting: retrieving examples, not facts",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["retrieval-augmented-generation"],
+      "requires": [
+        "retrieval-augmented-generation"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -527,7 +545,10 @@
       "title": "LoRA vs. RAG: permanently baked-in behavior vs. retrieved at query time",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["retrieval-augmented-generation", "fine-tuning-vs-prompting"],
+      "requires": [
+        "retrieval-augmented-generation",
+        "fine-tuning-vs-prompting"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -535,7 +556,9 @@
       "title": "Random selection vs. RAG retrieval: variety vs. relevance",
       "category": "llm-mechanics",
       "status": "covered",
-      "requires": ["retrieval-augmented-generation"],
+      "requires": [
+        "retrieval-augmented-generation"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -543,7 +566,9 @@
       "title": "Structured lookup vs. vector search: don't embed what you can just ask",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["vector-search"],
+      "requires": [
+        "vector-search"
+      ],
       "_comment_added": "Added manually 2026-09-25 - new category (data-storage), from a pasted RAG/embeddings topic list."
     },
     {
@@ -559,7 +584,10 @@
       "title": "Vector databases: approximate-nearest-neighbor indexing at scale",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["vector-search", "sqlite-vec"],
+      "requires": [
+        "vector-search",
+        "sqlite-vec"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -567,7 +595,9 @@
       "title": "Graph databases: relationships stored as first-class, pointer-linked objects",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["relational-databases"],
+      "requires": [
+        "relational-databases"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -575,7 +605,9 @@
       "title": "Index-free adjacency: the storage-engine technique behind graph databases",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["graph-databases"],
+      "requires": [
+        "graph-databases"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -583,7 +615,9 @@
       "title": "Columnar databases: optimized for scanning/aggregating, not fetching records",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["relational-databases"],
+      "requires": [
+        "relational-databases"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -591,7 +625,12 @@
       "title": "Polyglot persistence: different database types for different jobs",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["relational-databases", "vector-databases", "graph-databases", "columnar-databases"],
+      "requires": [
+        "relational-databases",
+        "vector-databases",
+        "graph-databases",
+        "columnar-databases"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
     },
     {
@@ -599,8 +638,85 @@
       "title": "Relational algebra vs. graph query languages",
       "category": "data-storage",
       "status": "covered",
-      "requires": ["graph-databases", "relational-databases"],
+      "requires": [
+        "graph-databases",
+        "relational-databases"
+      ],
       "_comment_added": "Added manually 2026-09-25, from a pasted RAG/embeddings topic list."
+    },
+    {
+      "id": "what-is-ai-today",
+      "title": "What people actually mean by 'AI' right now (and what a chatbot is)",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [],
+      "_comment_added": "Added manually 2027-01-01 - new category, a true beginner on-ramp requested for a friend new to AI, meant to sit before llm-mechanics."
+    },
+    {
+      "id": "how-ai-chatbots-actually-work",
+      "title": "How a chatbot 'thinks': predicting the next word",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [
+        "what-is-ai-today"
+      ],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch."
+    },
+    {
+      "id": "ai-confidently-wrong",
+      "title": "Why an AI can sound completely sure and still be wrong",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [
+        "how-ai-chatbots-actually-work"
+      ],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch - beginner precursor to the deeper existing 'hallucination' lesson."
+    },
+    {
+      "id": "getting-good-results-from-ai",
+      "title": "Getting good results from AI: be specific, give context, iterate",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [
+        "what-is-ai-today"
+      ],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch - beginner on-ramp to the deeper existing prompt-engineering-basics lesson."
+    },
+    {
+      "id": "ai-vs-search-engine",
+      "title": "AI chat vs. a search engine: different tools for different questions",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [
+        "how-ai-chatbots-actually-work"
+      ],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch."
+    },
+    {
+      "id": "picking-the-right-ai-tool",
+      "title": "Chat, image, code, voice: picking the right AI tool for the job",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [
+        "what-is-ai-today"
+      ],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch."
+    },
+    {
+      "id": "privacy-basics-for-ai-tools",
+      "title": "What not to paste into an AI chat",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch."
+    },
+    {
+      "id": "free-vs-paid-ai-tools",
+      "title": "Free vs. paid AI tools: what actually changes",
+      "category": "ai-101",
+      "status": "covered",
+      "requires": [],
+      "_comment_added": "Added manually 2027-01-01, part of the ai-101 batch - closes out the track."
     }
   ],
   "question_queue": [

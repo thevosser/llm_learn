@@ -1,0 +1,14 @@
+{
+  "type": "toggle",
+  "prompt": "Same request - \"summarize this 1-page article into 3 bullet points\" - sent to a free-tier model and a paid flagship model:",
+  "options": [
+    {
+      "label": "Free-tier model",
+      "content": "For a short, everyday task like this, you'll likely get a perfectly solid summary - this kind of task sits well within what even a smaller, older model handles reliably. The gap you're more likely to hit is a usage cap if you send a lot of messages in a short window, not the quality of this particular answer."
+    },
+    {
+      "label": "Paid flagship model",
+      "content": "Also handles this easily - the real difference would show up on a harder task (a subtle coding bug, a long multi-step reasoning problem, a much longer document) where the stronger model's extra capability actually gets exercised. On a simple task like this one, you're mostly paying for higher limits and extra features, not a noticeably better summary."
+    }
+  ]
+}

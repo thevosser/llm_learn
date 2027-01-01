@@ -1,0 +1,22 @@
+{
+  "type": "steps",
+  "prompt": "Four different jobs - drag through and see which category of AI tool actually fits each one:",
+  "steps": [
+    {
+      "label": "\"Draft a cover letter for this job posting\"",
+      "content": "Text chat tool - pure language synthesis from a description, exactly what next-word prediction is built for."
+    },
+    {
+      "label": "\"Make a concept illustration of a treehouse library\"",
+      "content": "Image generation tool - a visual, not a sequence of predicted words. A chat tool alone can describe one; it can't paint one."
+    },
+    {
+      "label": "\"Find the bug in this 200-line function\"",
+      "content": "A code-focused AI tool - same underlying chatbot mechanism, but trained and wired to read and edit real files directly rather than just discuss code in prose."
+    },
+    {
+      "label": "\"Set a timer while my hands are covered in flour\"",
+      "content": "A voice assistant - speech in, action or speech out. Notice this one barely needs the chatbot layer at all; it's closer to a simple command than something needing reasoning."
+    }
+  ]
+}

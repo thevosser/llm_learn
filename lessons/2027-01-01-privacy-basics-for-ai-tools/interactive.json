@@ -1,0 +1,14 @@
+{
+  "type": "toggle",
+  "prompt": "You want help figuring out why your code can't connect to a database. Two ways to ask for that help:",
+  "options": [
+    {
+      "label": "Paste the real connection string, with the password in it",
+      "content": "The literal secret now exists on a third-party server, in a chat log, for no real benefit - the model doesn't need the actual password value to diagnose a connection error, only the shape of the problem."
+    },
+    {
+      "label": "Describe the error and redact the secret",
+      "content": "\"Connection to my Postgres database fails with error X, here's my connection string with the password replaced by PLACEHOLDER\" - gives the model everything it needs to actually help, with zero real secrets ever leaving your machine."
+    }
+  ]
+}
